@@ -1,0 +1,283 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  color: #002b5c;
+  margin: 0;
+  padding: 0;
+}
+
+.conteudo{
+padding: 30px;
+text-transform: uppercase;
+}
+
+.orcamento-container {
+  width: 90%;
+  margin: 20px auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* Cabeçalho */
+.orcamento-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding: 10px 20px;
+  overflow: hidden;
+  margin-top:-60px ;
+}
+
+/* Logo */
+.logo-area img {
+  height: 350px; /* logo ampliada */
+}
+
+/* Caixa azul do orçamento */
+.orcamento-box {
+  position: relative;
+  background-color: #002b5c;
+  color: #fff;
+  width: 40%;
+  height: 300px;
+  margin-top:-100px;
+  margin-right: -100px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  border-radius: 0px 0px 0px 20px;
+  transform: skew(-20deg);
+  overflow: hidden;
+}
+
+/* Conteúdo dentro da caixa azul */
+.orcamento-conteudo {
+  padding-right: 150px;
+  text-align: left;
+  margin-left: -50px;
+  z-index: 3;
+}
+
+.orcamento-conteudo h2 {
+  font-size: 45px;
+  margin-bottom: 8px;
+}
+
+.orcamento-conteudo p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.conteudo{
+  margin-top: -50px;
+}
+
+.dados-cliente{
+  border-radius: 8px;
+  border: 1px solid rgb(198, 198, 201);
+  border-radius: 10px;
+  padding: 0px 20px 20px 20px;
+
+}
+
+/* Seções */
+section {
+  margin-top: 20px;
+}
+
+.conteudo h3 {
+  color: #002b5c;
+  border-radius: 4px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.conteudo .detalhe-azul{
+background-color: #002b5c;
+border-radius: 100%;
+width: 35px;
+height: 35px;
+overflow: hidden;
+}
+
+.conteudo i{
+color: #fff;
+margin-left: 10px;
+margin-top: 8px;
+}
+
+.dados-cliente form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.descricao-servicos, .materiais-equipamentos{
+  border: 1px solid rgb(198, 198, 201);
+  border-radius: 10px;
+  padding: 0px 20px 20px 20px;
+}
+
+thead tr{
+  background-color: #002b5c;
+  color: #fff;
+}
+
+.pagamento-observacoes {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.pagamento, .observacoes {
+  width: 50%;
+  border: 1px solid rgb(198, 198, 201);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.pagamento ul{
+  list-style: none;
+  font-size: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-left: -40px;
+  gap: 5px;
+}
+
+.finalizar-orcamento{
+  display: flex;
+  gap: 10px;
+}
+
+.garantia{
+  width: 60%;
+  height: auto;
+  border: 1px solid rgb(198, 198, 201);
+  border-radius: 10px;
+  padding: 15px;
+  font-weight: bold;
+  text-transform: lowercase;
+} 
+
+
+.valor-total {
+  width: 40%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  border: 2px solid #ff7a00;
+  border-radius: 10px;
+}
+
+.valor-total div{
+  font-size: 18px;
+  color: #ff7a00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: -25px;
+
+}
+
+.valor-total h3{
+  justify-content: center;
+  font-size: 15px;
+}
+
+/* Rodapé */
+.orcamento-footer {
+  display: flex;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.informativo, .assinatura{
+  width: 50%;
+  font-weight: bold;
+}
+
+.contato{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  border-top: 2px solid #ff7a00;
+  font-weight: bold;
+}
+
+hr{
+   height: 40px;
+    border-left: 1px solid #000;
+  }
+
+.contato .strong1{
+display: flex;
+justify-content: center;
+align-items: end;
+width: 50%;
+gap: 5px;
+}
+
+.contato .strong2{
+display: flex;
+justify-content: center;
+align-items: center;
+width: 50%;
+gap: 10px;
+}
+
+.contato .strong1 i{
+  color: #002b5c;
+  font-size: 25px;
+}
+
+.contato .strong2 i{
+  color: #ff7a00;
+  font-size: 40px;
+}
+
+.rodape-servicos {
+  background-color: #002b5c;
+  display: flex;
+  justify-content: space-around;
+  margin-top: -30px;
+  padding: 0px 50px 0 50px;
+}
+
+.servico {
+  text-align: center;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap:10px;
+  
+}
+
+.servico i {
+  font-size: 22px;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
